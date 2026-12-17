@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/YajPanchal/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/YajPanchal/Leetcode/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/YajPanchal/Leetcode/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/YajPanchal/Leetcode/tree/master/1903-largest-odd-number-in-string) |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/YajPanchal/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0189-rotate-array](https://github.com/YajPanchal/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/YajPanchal/Leetcode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/YajPanchal/Leetcode/tree/master/0485-max-consecutive-ones) |
 ## Enumeration
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/YajPanchal/Leetcode/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/YajPanchal/Leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/YajPanchal/Leetcode/tree/master/0344-reverse-string) |
 ## String
 |  |
