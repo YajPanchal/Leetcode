@@ -2,9 +2,9 @@ class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
         int i=0;
-        for(int j=0 ; j <= nums.size()-1 ; j++){
-            if(nums[i] != nums[j]){
-                nums[i+1]=nums[j];
+        for(auto x:nums){
+            if(nums[i] != x){
+                nums[i+1]=x;
                 i++;
             }
         }
