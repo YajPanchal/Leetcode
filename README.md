@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/YajPanchal/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/YajPanchal/Leetcode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/YajPanchal/Leetcode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/YajPanchal/Leetcode/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/YajPanchal/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Array
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/YajPanchal/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/YajPanchal/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/YajPanchal/Leetcode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/YajPanchal/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/YajPanchal/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/YajPanchal/Leetcode/tree/master/0485-max-consecutive-ones) |
 ## Enumeration
@@ -68,8 +70,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/YajPanchal/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/YajPanchal/Leetcode/tree/master/0268-missing-number) |
 ## String Matching
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/YajPanchal/Leetcode/tree/master/0796-rotate-string) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/YajPanchal/Leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/YajPanchal/Leetcode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/YajPanchal/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
